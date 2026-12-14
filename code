@@ -1,7 +1,32 @@
-body {  animation: subtle-tilt 60s infinite alternate ease-in-out;
-  transform-origin: center center;}
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>Belangrijk Project</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f4f4f9;
+      /* De prank: langzame kanteling van de hele pagina */
+      animation: subtle-tilt 60s infinite alternate ease-in-out;
+      transform-origin: center center;
+    }
 
-@keyframes subtle-tilt {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(2.5deg); }
-}
+    @keyframes subtle-tilt {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(2.5deg); }
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>Welkom bij het project</h1>
+    <p>Zit je monitor wel helemaal recht?</p>
+  </div>
+</body>
+</html>
