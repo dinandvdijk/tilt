@@ -1,0 +1,7 @@
+body {  animation: subtle-tilt 60s infinite alternate ease-in-out;
+  transform-origin: center center;}
+
+@keyframes subtle-tilt {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(2.5deg); }
+}
